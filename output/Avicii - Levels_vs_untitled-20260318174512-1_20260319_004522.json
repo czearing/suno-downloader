@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-19T00:45:22Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\Avicii - Levels.mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260318174512-1.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 132.9,
+    "bpm_source": "detected",
+    "key": {
+      "root": "G",
+      "mode": "major"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "synth"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Electro House",
+        "Electronic---Electro",
+        "Electronic---Progressive House",
+        "Electronic---Techno"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.89772403,
+      "approachability": 0.25335765,
+      "danceability": 0.9986469,
+      "hit_potential": 6.9
+    }
+  },
+  "suno": {
+    "bpm_bpm": 138.0,
+    "bpm_source": "detected",
+    "key": {
+      "root": "A#",
+      "mode": "major"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "electronic",
+        "fast",
+        "synth",
+        "beat"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---Electro",
+        "Electronic---Techno",
+        "Electronic---House",
+        "Electronic---Tech Trance",
+        "Electronic---Progressive House"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.92783344,
+      "approachability": 0.06688475,
+      "danceability": 0.9993667,
+      "hit_potential": 6.4
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 132.9,
+      "suno_bpm": 138.0,
+      "delta_bpm": 5.1
+    },
+    "key": {
+      "reference_key": "G major",
+      "suno_key": "A# major",
+      "match": false,
+      "distance_semitones": 3
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud"
+      ],
+      "instruments_in_suno_not_reference": [
+        "beat"
+      ],
+      "mood_in_reference_not_suno": [],
+      "mood_in_suno_not_reference": [],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---Electro House"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Tech Trance"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    },
+    "quality": {
+      "engagement_delta": 0.03,
+      "approachability_delta": -0.19,
+      "danceability_delta": 0.0,
+      "hit_potential_delta": -0.5
+    }
+  }
+}

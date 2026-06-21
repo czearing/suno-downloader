@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-19T00:21:30Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\Avicii - Levels.mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260318172121-1.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 132.9,
+    "bpm_source": "detected",
+    "key": {
+      "root": "G",
+      "mode": "major"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "synth"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Electro House",
+        "Electronic---Electro",
+        "Electronic---Progressive House",
+        "Electronic---Techno"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.89772403,
+      "approachability": 0.25335765,
+      "danceability": 0.9986469,
+      "hit_potential": 6.9
+    }
+  },
+  "suno": {
+    "bpm_bpm": 131.93,
+    "bpm_source": "detected",
+    "key": {
+      "root": "A#",
+      "mode": "major"
+    },
+    "tags": {
+      "instruments": [
+        "fast",
+        "techno",
+        "electronic",
+        "piano",
+        "synth"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Electro House",
+        "Electronic---Techno",
+        "Electronic---Italo House",
+        "Electronic---Electro"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "chromatic",
+        "sparse"
+      ]
+    },
+    "quality": {
+      "engagement": 0.90464723,
+      "approachability": 0.2160623,
+      "danceability": 0.9990687,
+      "hit_potential": 6.8
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 132.9,
+      "suno_bpm": 131.93,
+      "delta_bpm": -0.97
+    },
+    "key": {
+      "reference_key": "G major",
+      "suno_key": "A# major",
+      "match": false,
+      "distance_semitones": 3
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud"
+      ],
+      "instruments_in_suno_not_reference": [
+        "piano"
+      ],
+      "mood_in_reference_not_suno": [],
+      "mood_in_suno_not_reference": [],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---Progressive House"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Italo House"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    },
+    "quality": {
+      "engagement_delta": 0.01,
+      "approachability_delta": -0.04,
+      "danceability_delta": 0.0,
+      "hit_potential_delta": -0.1
+    }
+  }
+}

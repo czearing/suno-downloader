@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-19T15:42:37Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\K-391 & Alan Walker - Ignite (feat. Julie Bergan & Seungri).mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260319084224-2.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 123.05,
+    "bpm_source": "detected",
+    "key": {
+      "root": "B",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "dance"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Drum n Bass",
+        "Electronic---Dubstep",
+        "Electronic---Tropical House",
+        "Electronic---Downtempo"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.87104726,
+      "approachability": 0.32772422,
+      "danceability": 0.999159,
+      "hit_potential": 7.1
+    }
+  },
+  "suno": {
+    "bpm_bpm": 118.33,
+    "bpm_source": "detected",
+    "key": {
+      "root": "C",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "electronic",
+        "fast",
+        "synth",
+        "beat"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---Synthwave",
+        "Electronic---House",
+        "Electronic---Vaporwave",
+        "Electronic---Ambient",
+        "Electronic---Chiptune"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.79603237,
+      "approachability": 0.34106237,
+      "danceability": 0.99779,
+      "hit_potential": 6.8
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 123.05,
+      "suno_bpm": 118.33,
+      "delta_bpm": -4.72
+    },
+    "key": {
+      "reference_key": "B minor",
+      "suno_key": "C minor",
+      "match": false,
+      "distance_semitones": 1
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud",
+        "dance"
+      ],
+      "instruments_in_suno_not_reference": [
+        "synth",
+        "beat"
+      ],
+      "mood_in_reference_not_suno": [],
+      "mood_in_suno_not_reference": [],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---Drum n Bass",
+        "Electronic---Dubstep",
+        "Electronic---Tropical House",
+        "Electronic---Downtempo"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Synthwave",
+        "Electronic---Vaporwave",
+        "Electronic---Ambient",
+        "Electronic---Chiptune"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    },
+    "quality": {
+      "engagement_delta": -0.08,
+      "approachability_delta": 0.01,
+      "danceability_delta": -0.0,
+      "hit_potential_delta": -0.3
+    }
+  }
+}

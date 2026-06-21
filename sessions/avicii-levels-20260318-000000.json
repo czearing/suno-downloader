@@ -1,0 +1,92 @@
+{
+  "reference": "C:/code/Personal/suno-downloader/reference/Avicii - Levels.mp3",
+  "started_at": "2026-03-18T00:00:00Z",
+  "completed_at": "2026-03-19T00:34:41Z",
+  "termination_reason": "Key match not achievable after 8 iterations -- G major was never produced regardless of key specification strategy. Presenting best results.",
+  "iterations": [
+    {
+      "iteration": 1,
+      "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in B major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318170729-1.mp3", "hit_potential": 6.3, "bpm_delta": 1.14, "key_match": false, "key": "B minor", "key_distance": 4, "top_genre": "Electronic---Electro House" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318170729-2.mp3", "hit_potential": 6.4, "bpm_delta": -0.21, "key_match": false, "key": "A major", "key_distance": 2, "top_genre": "Electronic---Electro House" },
+      "best_match_track": "TRACK_2",
+      "best_quality_track": "TRACK_2"
+    },
+    {
+      "iteration": 2,
+      "prompt": "Euphoric progressive house and big room electro house with techno-inflected drive. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at approximately 133 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in G major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop over a stripped techno percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318171220-1.mp3", "hit_potential": 6.3, "bpm_delta": 8.15, "key_match": false, "key": "B minor", "key_distance": 4, "top_genre": "Electronic---Tech Trance" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318171220-2.mp3", "hit_potential": 6.3, "bpm_delta": 4.24, "key_match": false, "key": "F major", "key_distance": 2, "top_genre": "Electronic---Electro" },
+      "best_match_track": "TRACK_2",
+      "best_quality_track": "TRACK_2"
+    },
+    {
+      "iteration": 3,
+      "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 133 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in G major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318171801-1.mp3", "hit_potential": 6.3, "bpm_delta": 3.97, "key_match": false, "key": "F major", "key_distance": 2, "top_genre": "Electronic---Tech Trance" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318171801-2.mp3", "hit_potential": 6.5, "bpm_delta": 5.97, "key_match": false, "key": "F major", "key_distance": 2, "top_genre": "Electronic---Tech Trance" },
+      "best_match_track": "TRACK_1",
+      "best_quality_track": "TRACK_2"
+    },
+    {
+      "iteration": 4,
+      "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in G major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172121-1.mp3", "hit_potential": 6.8, "bpm_delta": -0.97, "key_match": false, "key": "A# major", "key_distance": 3, "top_genre": "Electronic---House" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172121-2.mp3", "hit_potential": 6.5, "bpm_delta": 0.00, "key_match": false, "key": "A# major", "key_distance": 3, "top_genre": "Electronic---Techno" },
+      "best_match_track": "TRACK_2",
+      "best_quality_track": "TRACK_1"
+    },
+    {
+      "iteration": 5,
+      "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in A major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172511-1.mp3", "hit_potential": 6.4, "bpm_delta": 6.79, "key_match": false, "key": "C major", "key_distance": 5, "top_genre": "Electronic---Electro" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172511-2.mp3", "hit_potential": 6.2, "bpm_delta": -0.85, "key_match": false, "key": "C major", "key_distance": 5, "top_genre": "Electronic---Tech Trance" },
+      "best_match_track": "TRACK_2",
+      "best_quality_track": "TRACK_1"
+    },
+    {
+      "iteration": 6,
+      "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted firmly in G major. All melodic phrases and chord stabs resolve to G major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172823-1.mp3", "hit_potential": 6.3, "bpm_delta": 2.10, "key_match": false, "key": "A# major", "key_distance": 3, "top_genre": "Electronic---Electro House" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172823-2.mp3", "hit_potential": 6.5, "bpm_delta": -40.40, "key_match": false, "key": "F major", "key_distance": 2, "top_genre": "Electronic---House" },
+      "best_match_track": "TRACK_1",
+      "best_quality_track": "TRACK_2"
+    },
+    {
+      "iteration": 7,
+      "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth anchored to G major root position chords, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in G major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318173127-1.mp3", "hit_potential": 6.5, "bpm_delta": 3.39, "key_match": false, "key": "A# major", "key_distance": 3, "top_genre": "Electronic---Electro" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318173127-2.mp3", "hit_potential": 6.2, "bpm_delta": -1.85, "key_match": false, "key": "A# major", "key_distance": 3, "top_genre": "Electronic---Electro House" },
+      "best_match_track": "TRACK_2",
+      "best_quality_track": "TRACK_1"
+    },
+    {
+      "iteration": 8,
+      "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals.",
+      "track_1": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318173440-1.mp3", "hit_potential": 6.4, "bpm_delta": -1.24, "key_match": false, "key": "A# minor", "key_distance": 3, "top_genre": "Electronic---Techno" },
+      "track_2": { "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318173440-2.mp3", "hit_potential": 6.3, "bpm_delta": 46.51, "key_match": false, "key": "B minor", "key_distance": 4, "top_genre": "Electronic---Electro House" },
+      "best_match_track": "TRACK_1",
+      "best_quality_track": "TRACK_1"
+    }
+  ],
+  "best_by_hit_potential": {
+    "iteration": 4,
+    "track": "TRACK_1",
+    "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172121-1.mp3",
+    "hit_potential": 6.8,
+    "bpm_delta": -0.97,
+    "key": "A# major",
+    "top_genre": "Electronic---House",
+    "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in G major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals."
+  },
+  "best_by_match": {
+    "iteration": 4,
+    "track": "TRACK_2",
+    "file": "C:/code/Personal/suno-downloader/downloads/untitled-20260318172121-2.mp3",
+    "hit_potential": 6.5,
+    "bpm_delta": 0.00,
+    "key": "A# major",
+    "top_genre": "Electronic---Techno",
+    "prompt": "Euphoric progressive house and big room electro house. Staccato gospel piano stab loop that repeats with ecstatic obsession, driving four-on-the-floor kick at 126 BPM with a deep sub-kick transient, wide supersaw lead synth stacked in layered fifths, pumping sidechain bass that makes the whole mix breathe, shimmering sixteenth-note open hi-hats. Rooted in G major. High energy. Euphoric and stadium-wide, like a festival crowd lifting their arms the instant the drop hits. Opens with a filtered piano stab loop building over a stripped percussion bed, tension rises through a breakdown where bass drops away, then explodes into a full drop with hard sidechain compression and a saturated stereo supersaw wall. Mix is loud, punchy, and wide with aggressive sidechain pumping. Instrumental only, no vocals."
+  }
+}

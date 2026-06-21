@@ -1,0 +1,25 @@
+{
+  "name": "suno-downloader",
+  "version": "0.1.0",
+  "description": "CLI tool to automate Suno song generation and download via Playwright",
+  "type": "module",
+  "bin": {
+    "suno-dl": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "install:browser": "playwright install chromium"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "commander": "^12",
+    "dotenv": "^16",
+    "playwright": "^1.44",
+    "slugify": "^1.6"
+  },
+  "devDependencies": {
+    "eslint": "^9"
+  }
+}

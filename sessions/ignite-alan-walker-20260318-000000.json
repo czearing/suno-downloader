@@ -1,0 +1,59 @@
+{
+  "reference": "C:/Code/Personal/suno-downloader/reference/K-391 & Alan Walker - Ignite (feat. Julie Bergan & Seungri).mp3",
+  "started_at": "2026-03-18T00:00:00Z",
+  "iterations": [
+    {
+      "iteration": 1,
+      "prompt": "Anthemic future bass EDM-pop, rooted in A minor, high energy, at 128 BPM. Stacked supersaw lead synth with wide stereo spread drives the drop, euphoric yet desolate, like standing at the edge of a stadium stage in darkness as a single spark catches before the crowd floods with light. Punchy kick with heavy sidechain compression pumps the entire mix on every beat. Lush pad synths deliver swelling emotional chord stabs. Plucked arp synth carries a crystalline melodic hook through the intro. Opens with sparse arpeggios over atmospheric reverse-cymbal sweeps, builds through a filtered tension ramp, drops into the supersaw-driven melodic chorus, mid-section intensifies the chord swells before fading into a sustained reverb-washed chord wash. Thick wet reverb on pads, tight dry kick. Instrumental only, no vocals.",
+      "reasoning": "Initial prompt based on assumed A minor / 128 BPM.",
+      "track_1": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318222828-1.mp3", "hit_potential": 6.2, "bpm_delta": 10.53, "key_match": false },
+      "track_2": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318222828-2.mp3", "hit_potential": 6.3, "bpm_delta": 8.54, "key_match": false },
+      "best_match_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318222828-2.mp3",
+      "best_quality_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318222828-2.mp3"
+    },
+    {
+      "iteration": 2,
+      "prompt": "Anthemic future bass house, rooted in B minor, high energy, at 123 BPM. Stacked supersaw lead synth with wide stereo spread anchors the drop, euphoric yet desolate, like a single spark catching on a dark stadium stage before the crowd floods with light. Punchy kick with heavy sidechain compression pumps every beat. Plucked marimba-guitar synth carries a crystalline, earworm melodic hook through the intro. Lush pad synths deliver swelling offbeat chord stabs. Opens with sparse marimba arpeggios over atmospheric tension build, drops into the supersaw-driven house chorus, mid-section pulls back to a half-time wobble bass breakdown before rebuilding to a final climactic chord swell. Thick wet reverb on pads, tight dry kick, open stereo field on lead. Instrumental only, no vocals.",
+      "reasoning": "Corrected key to B minor and BPM to 123. Added marimba and wobble bass - caused key to drift to F major (6 semi off). Bad.",
+      "track_1": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318223453-1.mp3", "hit_potential": 6.4, "bpm_delta": 18.47, "key_match": false },
+      "track_2": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318223453-2.mp3", "hit_potential": 6.5, "bpm_delta": 8.92, "key_match": false },
+      "best_match_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318223453-2.mp3",
+      "best_quality_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318223453-2.mp3"
+    },
+    {
+      "iteration": 3,
+      "prompt": "Electro house and tropical house crossover. Supersaw lead synth with wide stereo detune rooted in A minor, fast staccato tropical pluck synth firing eighth-note melodic hooks, sidechain-pumped kick drum driving at 115 BPM, lush electro house chord pads chopped on offbeats, punchy distorted clap with loud transient snap. High energy, euphoric yet desolate, like standing alone in a 60,000-seat stadium with pyrotechnics firing overhead and the crowd gone silent. Opens with the pluck melody over a tension build, drops into the electro house full mix with supersaw dominating, mid-section intensifies with layered pads and clap hits, fades into the pluck lead alone. Wide stereo field, heavy sidechain compression, loud punchy mix. Instrumental only, no vocals.",
+      "reasoning": "Returned to A minor, lowered BPM to 115, removed wobble bass/marimba, added tropical pluck synth. Best result.",
+      "track_1": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224026-1.mp3", "hit_potential": 7.3, "bpm_delta": 4.53, "key_match": false },
+      "track_2": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224026-2.mp3", "hit_potential": 6.8, "bpm_delta": 13.88, "key_match": false },
+      "best_match_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224026-1.mp3",
+      "best_quality_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224026-1.mp3"
+    },
+    {
+      "iteration": 4,
+      "prompt": "Electro house and tropical house crossover. Supersaw lead synth with wide stereo detune rooted in A minor, fast staccato tropical pluck synth firing eighth-note melodic hooks, sidechain-pumped kick drum driving at 117 BPM, lush electro house chord pads chopped on offbeats, punchy distorted clap with loud transient snap. High energy, euphoric yet desolate, like standing alone in a 60,000-seat stadium with pyrotechnics firing overhead and the crowd gone silent. Opens with the pluck melody over a tension build, drops into the electro house full mix with supersaw dominating, mid-section intensifies with layered pads and clap hits, fades into the pluck lead alone. Wide stereo field, heavy sidechain compression, loud punchy mix. Instrumental only, no vocals.",
+      "reasoning": "BPM nudged from 115 to 117. Genre drifted to Electro for both tracks despite same prompt structure.",
+      "track_1": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224543-1.mp3", "hit_potential": 6.6, "bpm_delta": 13.59, "key_match": false },
+      "track_2": { "file": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224543-2.mp3", "hit_potential": 6.6, "bpm_delta": 2.70, "key_match": false },
+      "best_match_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224543-2.mp3",
+      "best_quality_track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224543-2.mp3"
+    }
+  ],
+  "best_by_hit_potential": {
+    "iteration": 3,
+    "track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224026-1.mp3",
+    "hit_potential": 7.3,
+    "bpm_delta": 4.53,
+    "key_distance_semitones": 1,
+    "genre": "Electronic---House"
+  },
+  "best_by_match": {
+    "iteration": 3,
+    "track": "C:/Code/Personal/suno-downloader/downloads/untitled-20260318224026-1.mp3",
+    "bpm_delta": 4.53,
+    "key_match": false,
+    "key_distance_semitones": 1,
+    "genre_match": true,
+    "energy_match": true
+  }
+}

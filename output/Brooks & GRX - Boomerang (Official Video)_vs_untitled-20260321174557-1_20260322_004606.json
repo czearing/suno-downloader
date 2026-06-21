@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-22T00:46:06Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\Brooks & GRX - Boomerang (Official Video).mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260321174557-1.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 137.33,
+    "bpm_source": "detected",
+    "key": {
+      "root": "C",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "dance"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---Electro House",
+        "Electronic---Dubstep",
+        "Electronic---House",
+        "Electronic---Electro",
+        "Electronic---Bassline"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "chromatic",
+        "sparse"
+      ]
+    },
+    "quality": {
+      "engagement": 0.9413271,
+      "approachability": 0.055641487,
+      "danceability": 0.99922645,
+      "hit_potential": 6.4,
+      "mood_dark_to_happy": 0.12554713,
+      "mood_aggressive": 0.54212123,
+      "mood_sad": 0.033250287,
+      "mood_acoustic": 0.0050751134,
+      "timbre_bright": 0.46349618,
+      "mood_party": 0.00733164,
+      "mood_electronic": 0.9955389
+    }
+  },
+  "suno": {
+    "bpm_bpm": 133.56,
+    "bpm_source": "detected",
+    "key": {
+      "root": "C",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "dance",
+        "beat"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "aggressive"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---Electro",
+        "Electronic---Tech Trance",
+        "Electronic---Trance",
+        "Electronic---House",
+        "Electronic---Electro House"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.8986031,
+      "approachability": 0.06919882,
+      "danceability": 0.99757797,
+      "hit_potential": 6.3,
+      "mood_dark_to_happy": 0.17507845,
+      "mood_aggressive": 0.60994697,
+      "mood_sad": 0.047027074,
+      "mood_acoustic": 0.0034169138,
+      "timbre_bright": 0.4609403,
+      "mood_party": 0.014122388,
+      "mood_electronic": 0.99575233
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 137.33,
+      "suno_bpm": 133.56,
+      "delta_bpm": -3.77
+    },
+    "key": {
+      "reference_key": "C minor",
+      "suno_key": "C minor",
+      "match": true,
+      "distance_semitones": 0
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud"
+      ],
+      "instruments_in_suno_not_reference": [
+        "beat"
+      ],
+      "mood_in_reference_not_suno": [
+        "mysterious"
+      ],
+      "mood_in_suno_not_reference": [
+        "aggressive"
+      ],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---Dubstep",
+        "Electronic---Bassline"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Tech Trance",
+        "Electronic---Trance"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    },
+    "quality": {
+      "engagement_delta": -0.04,
+      "approachability_delta": 0.01,
+      "danceability_delta": -0.0,
+      "hit_potential_delta": -0.1,
+      "mood_dark_to_happy_delta": 0.05,
+      "mood_aggressive_delta": 0.07,
+      "mood_sad_delta": 0.01,
+      "mood_acoustic_delta": -0.0,
+      "timbre_bright_delta": -0.0,
+      "mood_party_delta": 0.01,
+      "mood_electronic_delta": 0.0
+    },
+    "similarity_pct": 87.9
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-19T15:45:22Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\K-391 & Alan Walker - Ignite (feat. Julie Bergan & Seungri).mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260319084507-2.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 123.05,
+    "bpm_source": "detected",
+    "key": {
+      "root": "B",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "dance"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Drum n Bass",
+        "Electronic---Dubstep",
+        "Electronic---Tropical House",
+        "Electronic---Downtempo"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.87104726,
+      "approachability": 0.32772422,
+      "danceability": 0.999159,
+      "hit_potential": 7.1
+    }
+  },
+  "suno": {
+    "bpm_bpm": 159.61,
+    "bpm_source": "detected",
+    "key": {
+      "root": "D#",
+      "mode": "major"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "synth",
+        "dance"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Synthwave",
+        "Electronic---Nu-Disco",
+        "Electronic---Synth-pop",
+        "Electronic---Deep House"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.87457323,
+      "approachability": 0.4943566,
+      "danceability": 0.9991013,
+      "hit_potential": 7.7
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 123.05,
+      "suno_bpm": 159.61,
+      "delta_bpm": 36.56
+    },
+    "key": {
+      "reference_key": "B minor",
+      "suno_key": "D# major",
+      "match": false,
+      "distance_semitones": 4
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud"
+      ],
+      "instruments_in_suno_not_reference": [
+        "synth"
+      ],
+      "mood_in_reference_not_suno": [],
+      "mood_in_suno_not_reference": [],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---Drum n Bass",
+        "Electronic---Dubstep",
+        "Electronic---Tropical House",
+        "Electronic---Downtempo"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Synthwave",
+        "Electronic---Nu-Disco",
+        "Electronic---Synth-pop",
+        "Electronic---Deep House"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    },
+    "quality": {
+      "engagement_delta": 0.0,
+      "approachability_delta": 0.17,
+      "danceability_delta": -0.0,
+      "hit_potential_delta": 0.6
+    }
+  }
+}

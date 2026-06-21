@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-19T00:53:22Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\Avicii - Levels.mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260318175314-1.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 132.9,
+    "bpm_source": "detected",
+    "key": {
+      "root": "G",
+      "mode": "major"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "synth"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Electro House",
+        "Electronic---Electro",
+        "Electronic---Progressive House",
+        "Electronic---Techno"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.89772403,
+      "approachability": 0.25335765,
+      "danceability": 0.9986469,
+      "hit_potential": 6.9
+    }
+  },
+  "suno": {
+    "bpm_bpm": 133.62,
+    "bpm_source": "detected",
+    "key": {
+      "root": "A#",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "electronic",
+        "fast",
+        "beat",
+        "synth"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Electro",
+        "Electronic---Trance",
+        "Electronic---Electro House",
+        "Electronic---Hands Up"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.9213674,
+      "approachability": 0.12207103,
+      "danceability": 0.9991371,
+      "hit_potential": 6.6
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 132.9,
+      "suno_bpm": 133.62,
+      "delta_bpm": 0.72
+    },
+    "key": {
+      "reference_key": "G major",
+      "suno_key": "A# minor",
+      "match": false,
+      "distance_semitones": 3
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud"
+      ],
+      "instruments_in_suno_not_reference": [
+        "beat"
+      ],
+      "mood_in_reference_not_suno": [],
+      "mood_in_suno_not_reference": [],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---Progressive House",
+        "Electronic---Techno"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Trance",
+        "Electronic---Hands Up"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    },
+    "quality": {
+      "engagement_delta": 0.02,
+      "approachability_delta": -0.13,
+      "danceability_delta": 0.0,
+      "hit_potential_delta": -0.3
+    }
+  }
+}

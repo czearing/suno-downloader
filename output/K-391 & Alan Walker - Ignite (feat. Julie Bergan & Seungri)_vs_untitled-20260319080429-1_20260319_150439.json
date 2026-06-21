@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-19T15:04:39Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\K-391 & Alan Walker - Ignite (feat. Julie Bergan & Seungri).mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260319080429-1.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 123.05,
+    "bpm_source": "detected",
+    "key": {
+      "root": "B",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "dance"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Drum n Bass",
+        "Electronic---Dubstep",
+        "Electronic---Tropical House",
+        "Electronic---Downtempo"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.87104726,
+      "approachability": 0.32772422,
+      "danceability": 0.999159,
+      "hit_potential": 7.1
+    }
+  },
+  "suno": {
+    "bpm_bpm": 135.97,
+    "bpm_source": "detected",
+    "key": {
+      "root": "C",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "synth",
+        "beat"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---Progressive House",
+        "Electronic---Trance",
+        "Electronic---Tech Trance",
+        "Electronic---Progressive Trance",
+        "Electronic---Techno"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    },
+    "quality": {
+      "engagement": 0.92807305,
+      "approachability": 0.08383338,
+      "danceability": 0.99960583,
+      "hit_potential": 6.5
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 123.05,
+      "suno_bpm": 135.97,
+      "delta_bpm": 12.92
+    },
+    "key": {
+      "reference_key": "B minor",
+      "suno_key": "C minor",
+      "match": false,
+      "distance_semitones": 1
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud",
+        "dance"
+      ],
+      "instruments_in_suno_not_reference": [
+        "synth",
+        "beat"
+      ],
+      "mood_in_reference_not_suno": [],
+      "mood_in_suno_not_reference": [],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---House",
+        "Electronic---Drum n Bass",
+        "Electronic---Dubstep",
+        "Electronic---Tropical House",
+        "Electronic---Downtempo"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Progressive House",
+        "Electronic---Trance",
+        "Electronic---Tech Trance",
+        "Electronic---Progressive Trance",
+        "Electronic---Techno"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    },
+    "quality": {
+      "engagement_delta": 0.06,
+      "approachability_delta": -0.24,
+      "danceability_delta": 0.0,
+      "hit_potential_delta": -0.6
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "reference": "C:/Code/Personal/suno-downloader/reference/Brooks & GRX - Boomerang (Official Video).mp3",
+  "started_at": "2026-03-21T12:58:49",
+  "iterations": [
+    {
+      "iteration": 1,
+      "prompt": "Big room electro house, festival mainstage style. Rooted in A minor, driving at 128 BPM, high energy. Staccato electro house supersaw lead with plucked melodic hook opening the main theme; pounding four-on-the-floor kick drum acting as the bassline anchor; white noise sweep and snare roll build; chopped offbeat chord hits in the breakdown; deep sub-bass punch on the drop. Opens with a plucked synth melody over filtered low end, tension build strips to kick and risers, electro house drop unleashes the full supersaw hook. Like standing in a festival arena at the peak moment, light rigs firing as 50,000 people surge forward. Sidechain-pumped mix with a dry, punchy drop and wide stereo reverb on the breakdown pads. Urgent and euphoric. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321130409-1.mp3", "hit_potential": 6.6, "bpm_delta": -4.41, "key_match": true, "top_genre": "Electro House", "similarity": 90.5 },
+      "track_2": { "file": "downloads/untitled-20260321130409-2.mp3", "hit_potential": 6.5, "bpm_delta": 3.29, "key_match": true, "top_genre": "Electro House", "similarity": 90.2 },
+      "best_match_track": "downloads/untitled-20260321130409-2.mp3",
+      "best_quality_track": "downloads/untitled-20260321130409-1.mp3"
+    },
+    {
+      "iteration": 2,
+      "prompt": "Future bounce electro house. Rooted in A minor, driving at 131 BPM, high energy, tense and aggressive. Sidechain-ducked rebound bass with a spring-loaded attack that snaps back on every kick hit; staccato electro house supersaw lead with a plucked melodic hook; four-on-the-floor kick drum locking the groove; bright pluck synths carrying the melodic theme; white noise sweep and machine-gun snare rolls driving section transitions. Opens with plucked synths over filtered low end, tension build strips to kick and risers with rapid snare rolls, electro house drop releases the full supersaw and rebound bass in unison. Like a coiled spring released in a dark warehouse as strobes fire in tight rhythm. Sidechain-pumped mix with a punchy dry drop and wide stereo reverb on breakdown pads. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321131553-1.mp3", "hit_potential": 6.4, "bpm_delta": -1.55, "key_match": true, "top_genre": "Electro", "similarity": 83.6 },
+      "track_2": { "file": "downloads/untitled-20260321131553-2.mp3", "hit_potential": 6.4, "bpm_delta": 0.45, "key_match": true, "top_genre": "Electro", "similarity": 80.4 },
+      "best_match_track": "downloads/untitled-20260321131553-2.mp3",
+      "best_quality_track": "downloads/untitled-20260321131553-1.mp3"
+    },
+    {
+      "iteration": 3,
+      "prompt": "Big room electro house. Rooted in A minor, driving at 131 BPM, high energy, tense and urgent. Sidechain-ducked rebound bass with a spring-loaded snap on every kick hit; staccato electro house supersaw lead carrying a simple four-note repeating melodic hook built for crowd lock-in; four-on-the-floor kick drum anchoring the electro house groove; bright pluck synths restating the melodic theme with anthemic chord resolution on the downbeat; white noise sweeps and machine-gun snare rolls driving section transitions. Opens with pluck synths over filtered low end, tension build strips to kick and risers with rapid snare rolls, electro house drop releases full supersaw and rebound bass together with the hook returning in unison. Like a coiled spring released in a dark arena as strobes fire on every beat. Sidechain-pumped mix with a punchy dry drop and wide stereo reverb on breakdown pads. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321132141-1.mp3", "hit_potential": 6.5, "bpm_delta": -1.74, "key_match": true, "top_genre": "Electro", "similarity": 82.0 },
+      "track_2": { "file": "downloads/untitled-20260321132141-2.mp3", "hit_potential": 6.6, "bpm_delta": -1.34, "key_match": true, "top_genre": "Tech Trance", "similarity": 78.8 },
+      "best_match_track": "downloads/untitled-20260321132141-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321132141-2.mp3"
+    },
+    {
+      "iteration": 4,
+      "prompt": "Big room electro house, festival mainstage style. Rooted in A minor, driving at 131 BPM, high energy. Staccato electro house supersaw lead carrying a simple four-note melodic hook built for crowd lock-in; four-on-the-floor kick anchoring the groove; sidechain-ducked rebound bass with spring-loaded snap; hard snare fills on the tension build. Opens with plucked synth melody over filtered low end, tension build strips to kick and risers with anthemic chord resolution, electro house drop unleashes the full supersaw hook. Like standing in a festival arena at the peak moment, light rigs firing as 50,000 people surge forward. Sidechain-pumped mix with dry punchy drop and wide stereo reverb on breakdown pads. Urgent and euphoric. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321132645-1.mp3", "hit_potential": 6.4, "bpm_delta": -0.42, "key_match": true, "top_genre": "Tech Trance", "similarity": 76.3 },
+      "track_2": { "file": "downloads/untitled-20260321132645-2.mp3", "hit_potential": 6.4, "bpm_delta": 22.28, "key_match": true, "top_genre": "Electro", "similarity": 75.4 },
+      "best_match_track": "downloads/untitled-20260321132645-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321132645-1.mp3"
+    },
+    {
+      "iteration": 5,
+      "prompt": "Big room electro house, festival mainstage style. Rooted in A minor, driving at 131 BPM, high energy. Staccato electro house supersaw lead with plucked simple repeating melodic hook opening the main theme; pounding four-on-the-floor kick drum acting as the bassline anchor; white noise sweep and stacked snare drop build; chopped offbeat chord hits in the breakdown; punchy house bass with hard sidechain pump releasing on the upbeat. Opens with a plucked synth melody over filtered low end, tension build strips to kick and risers, electro house drop unleashes the full supersaw hook. Like standing in a festival arena at the peak moment, light rigs firing as 50,000 people surge forward. Sidechain-pumped mix with a dry, punchy drop and wide stereo reverb on the breakdown pads. Urgent and euphoric. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321133611-1.mp3", "hit_potential": 6.3, "bpm_delta": -1.37, "key_match": true, "top_genre": "Tech Trance", "similarity": 79.0 },
+      "track_2": { "file": "downloads/untitled-20260321133611-2.mp3", "hit_potential": 6.3, "bpm_delta": 15.19, "key_match": true, "top_genre": "Tech Trance", "similarity": 72.1 },
+      "best_match_track": "downloads/untitled-20260321133611-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321133611-1.mp3"
+    },
+    {
+      "iteration": 6,
+      "prompt": "Big room electro house, festival mainstage style. Rooted in A minor, driving at 131 BPM, high energy. Staccato electro house supersaw lead with plucked simple repeating melodic hook opening the main theme; pounding four-on-the-floor kick drum acting as the bassline anchor; white noise sweep and snare roll build; chopped offbeat chord hits in the breakdown; deep sub-bass punch on the drop. Opens with a plucked synth melody over filtered low end, tension build strips to kick and risers, electro house drop unleashes the full supersaw hook. Like standing in a festival arena at the peak moment, light rigs firing as 50,000 people surge forward. Sidechain-pumped mix with a dry, punchy drop and wide stereo reverb on the breakdown pads. Urgent and euphoric. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321133948-1.mp3", "hit_potential": 6.7, "bpm_delta": 1.29, "key_match": true, "top_genre": "House", "similarity": 77.5 },
+      "track_2": { "file": "downloads/untitled-20260321133948-2.mp3", "hit_potential": 6.9, "bpm_delta": -1.94, "key_match": true, "top_genre": "House", "similarity": 79.0 },
+      "best_match_track": "downloads/untitled-20260321133948-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321133948-2.mp3"
+    },
+    {
+      "iteration": 7,
+      "prompt": "Big room electro house, festival mainstage style. Rooted in A minor, driving at 131 BPM, high energy. Staccato electro house supersaw lead with plucked simple repeating melodic hook opening the main theme; pounding four-on-the-floor kick drum acting as the bassline anchor; white noise sweep and snare roll build; chopped offbeat electro house chord stabs in the breakdown; deep sub-bass punch on the drop. Opens with a plucked synth melody over filtered low end, tension build strips to kick and risers, electro house drop unleashes the full supersaw hook. Like standing in a festival arena at the peak moment, light rigs firing as 50,000 people surge forward. Sidechain-pumped mix with a dry, punchy drop and wide stereo reverb on the breakdown pads. Urgent and euphoric. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321134404-1.mp3", "hit_potential": 6.4, "bpm_delta": -0.43, "key_match": true, "top_genre": "Tech Trance", "similarity": 80.4 },
+      "track_2": { "file": "downloads/untitled-20260321134404-2.mp3", "hit_potential": 6.6, "bpm_delta": 1.76, "key_match": true, "top_genre": "Tech Trance", "similarity": 76.2 },
+      "best_match_track": "downloads/untitled-20260321134404-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321134404-2.mp3"
+    },
+    {
+      "iteration": 8,
+      "prompt": "Big room electro house, festival mainstage style. Rooted in A minor, driving at 131 BPM, high energy. Staccato electro house supersaw lead with plucked melodic hook opening the main theme; pounding four-on-the-floor kick drum acting as the bassline anchor; white noise sweep and snare roll build; chopped offbeat chord hits in the breakdown; deep sub-bass punch on the drop. Opens with a plucked synth melody over filtered low end, tension build strips to kick and risers, electro house drop unleashes the full supersaw hook. Like standing in a festival arena at the peak moment, light rigs firing as 50,000 people surge forward. Sidechain-pumped mix with a dry, punchy drop and wide stereo reverb on the breakdown pads. Urgent and euphoric. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321134833-1.mp3", "hit_potential": 6.4, "bpm_delta": 6.88, "key_match": true, "top_genre": "Tech Trance", "similarity": 79.4 },
+      "track_2": { "file": "downloads/untitled-20260321134833-2.mp3", "hit_potential": 6.4, "bpm_delta": 2.31, "key_match": true, "top_genre": "Tech Trance", "similarity": 74.1 },
+      "best_match_track": "downloads/untitled-20260321134833-2.mp3",
+      "best_quality_track": "downloads/untitled-20260321134833-2.mp3"
+    },
+    {
+      "iteration": 9,
+      "prompt": "Big room electro house, festival mainstage style. Rooted in A minor, driving at 128 BPM, high energy. Staccato electro house supersaw lead with plucked simple repeating melodic hook opening the main theme; pounding four-on-the-floor kick drum acting as the bassline anchor; white noise sweep and snare roll build; chopped offbeat chord hits in the breakdown; deep sub-bass punch on the drop. Opens with a plucked synth melody over filtered low end, tension build strips to kick and risers, electro house drop unleashes the full supersaw hook. Like standing in a festival arena at the peak moment, light rigs firing as 50,000 people surge forward. Sidechain-pumped mix with a dry, punchy drop and wide stereo reverb on the breakdown pads. Urgent and euphoric. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321135107-1.mp3", "hit_potential": 6.5, "bpm_delta": 2.09, "key_match": true, "top_genre": "Electro", "similarity": 86.3 },
+      "track_2": { "file": "downloads/untitled-20260321135107-2.mp3", "hit_potential": 6.5, "bpm_delta": -13.60, "key_match": true, "top_genre": "Electro House", "similarity": 88.4 },
+      "best_match_track": "downloads/untitled-20260321135107-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321135107-2.mp3"
+    },
+    {
+      "iteration": 17,
+      "prompt": "(from previous context — big room electro house variant targeting 92.3% similarity)",
+      "track_1": { "file": "downloads/untitled-20260321170542-1.mp3", "hit_potential": null, "bpm_delta": null, "key_match": true, "top_genre": "Electro House", "similarity": 92.3 },
+      "track_2": { "file": "downloads/untitled-20260321170542-2.mp3", "hit_potential": null, "bpm_delta": null, "key_match": true, "top_genre": "Electro House", "similarity": null },
+      "best_match_track": "downloads/untitled-20260321170542-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321170542-1.mp3"
+    },
+    {
+      "iteration": 18,
+      "prompt": "Future bounce, uplifting and buoyant, rooted in A minor, driving pulse at 128 BPM, medium-high energy. Dual short-decay pluck synths carry a simple repeating melodic hook, bright attack with fast release, stacked an octave apart and panned wide. Syncopated staccato electro house bass hits short percussive notes that bounce against the pluck melody, alternating rhythm with tight sidechain compression. Offbeat chord hits on chopped house piano fill the mid-range. Four-on-the-floor kick with claps on 2 and 4 and open hats on the offbeat. Opens with a sparse pluck melody over brooding bass, builds tension through rising chord hits, drops into a locked syncopated groove where bass and dual pluck layers trade short bouncing phrases. Dry close mix on the drop, minimal reverb, punchy and percussive. Playful and propulsive, like a melody that keeps arcing back to its starting point. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321171155-1.mp3", "hit_potential": 6.6, "bpm_delta": 26.81, "key_match": true, "top_genre": "House", "similarity": 82.5 },
+      "track_2": { "file": "downloads/untitled-20260321171155-2.mp3", "hit_potential": 6.6, "bpm_delta": -3.07, "key_match": true, "top_genre": "House", "similarity": 78.0 },
+      "best_match_track": "downloads/untitled-20260321171155-2.mp3",
+      "best_quality_track": "downloads/untitled-20260321171155-1.mp3"
+    },
+    {
+      "iteration": 19,
+      "prompt": "Electro house future bounce, raw and mysterious with bright chromatic edge, rooted in A minor, driving pulse at 128 BPM, medium-high energy. Dual short-decay pluck synths carry a simple repeating melodic hook, bright attack with fast release, stacked an octave apart and panned wide. Heavy dubstep-weight electro house bass drops hard on the one, short percussive syncopated hits that coil and snap against the pluck melody with tight sidechain compression. Offbeat chopped house piano chord hits fill the mid-range. Four-on-the-floor kick with claps on 2 and 4 and open hats on the offbeat. Opens with sparse pluck melody over dark brooding bass, drops into locked electro house groove where heavy bass and dual pluck layers trade short bouncing phrases. Dry punchy mix, minimal reverb, coiled dark energy under the bright melody. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321171740-1.mp3", "hit_potential": 6.4, "bpm_delta": -6.51, "key_match": true, "top_genre": "Electro", "similarity": 85.8 },
+      "track_2": { "file": "downloads/untitled-20260321171740-2.mp3", "hit_potential": 6.2, "bpm_delta": -0.68, "key_match": true, "top_genre": "Chiptune", "similarity": 85.4 },
+      "best_match_track": "downloads/untitled-20260321171740-2.mp3",
+      "best_quality_track": "downloads/untitled-20260321171740-1.mp3"
+    },
+    {
+      "iteration": 20,
+      "prompt": "Electro house future bounce, raw and aggressive with bright chromatic edge, rooted in A minor, driving pulse at 128 BPM, high energy, loud dancefloor power. Staccato pluck synth carries a simple repeating chromatic melodic hook, bright attack, panned wide. Electro house supersaw lead surges in on the drop, stacked beneath the pluck melody, filling the mid-high range with hard-edged electro house wall of sound. Heavy dubstep-weight electro house bass drops hard on the one, percussive syncopated hits that coil and snap with tight sidechain compression. Offbeat chopped house piano chord hits fill the mid-range. Four-on-the-floor kick with claps on 2 and 4 and open hats on the offbeat. Opens with sparse pluck melody over dark brooding bass, drops into locked electro house groove where supersaw and pluck layers trade short bouncing phrases. Dry punchy mix, minimal reverb, coiled dark energy under bright aggressive melody. Instrumental only, no vocals.",
+      "track_1": { "file": "downloads/untitled-20260321172222-1.mp3", "hit_potential": 6.3, "bpm_delta": -5.63, "key_match": true, "top_genre": "Electro House", "similarity": 87.0 },
+      "track_2": { "file": "downloads/untitled-20260321172222-2.mp3", "hit_potential": 6.1, "bpm_delta": -5.84, "key_match": true, "top_genre": "Electro", "similarity": 86.3 },
+      "best_match_track": "downloads/untitled-20260321172222-1.mp3",
+      "best_quality_track": "downloads/untitled-20260321172222-1.mp3"
+    }
+  ],
+    {
+      "iteration": 41,
+      "prompt": "Electro house future bounce, festival mainstage style, relentless and propulsive with coiled kinetic tension. Rooted in A minor, driving pulse at 128 BPM, high energy. Bright pluck synth carries a simple repeating melodic hook with open space between phrases, tight bright attack panned wide. Electro house supersaw lead surges in on the drop beneath the pluck melody, hard-edged wall of sound. Heavy dubstep-weight electro house bass hits short syncopated percussive notes coiling against the kick, tight sidechain compression. Offbeat chopped piano chord hits fill the mid-range. Four-on-the-floor kick with claps on 2 and 4 and open hats on the offbeat. Opens with sparse pluck melody over dark filtered bass, electro house drop unleashes supersaw and pluck in unison. Like an object launched into open air, arcing outward and snapping back under its own force. Sidechain-pumped mix with dry punchy drop and wide stereo reverb on breakdown pads. Instrumental only, no vocals.",
+      "reasoning": "Replaced festival arena sensory anchor with boomerang-kinetic image to break melodic lock; shifted mood to relentless/propulsive; added open space between phrases to reduce note density",
+      "track_1": { "file": "downloads/untitled-20260322101644-1.mp3", "hit_potential": 6.3, "bpm_delta": -4.84, "key_match": true, "top_genre": "Electro House", "similarity": 87.7 },
+      "track_2": { "file": "downloads/untitled-20260322101644-2.mp3", "hit_potential": 6.5, "bpm_delta": -4.55, "key_match": true, "top_genre": "Electro", "similarity": 82.6 },
+      "best_match_track": "downloads/untitled-20260322101644-1.mp3",
+      "best_quality_track": "downloads/untitled-20260322101644-2.mp3"
+    },
+    {
+      "iteration": 42,
+      "prompt": "Electro house future bounce, festival mainstage style, raw and mysterious with coiled dark tension. Rooted in A minor, driving pulse at 128 BPM, high energy. Bright pluck synth carries a simple repeating melodic hook with open space between phrases, tight bright attack panned wide. Electro house supersaw lead surges in on the drop beneath the pluck melody, hard-edged wall of sound. Heavy dubstep-weight electro house bass hits short syncopated percussive notes coiling against the kick, tight sidechain compression. Offbeat chopped piano chord hits fill the mid-range. Four-on-the-floor kick with claps on 2 and 4 and open hats on the offbeat. Opens with sparse pluck melody over dark filtered bass, electro house drop unleashes supersaw and pluck in unison. Like an object launched into open air, arcing outward and snapping back under its own force. Sidechain-pumped mix with dry punchy drop and wide stereo reverb on breakdown pads. Instrumental only, no vocals.",
+      "reasoning": "Restored original mood phrase 'raw and mysterious with coiled dark tension' to match reference mood tags while keeping new sensory anchor that broke melodic lock",
+      "track_1": { "file": "downloads/untitled-20260322102104-1.mp3", "hit_potential": 6.3, "bpm_delta": -4.34, "key_match": true, "top_genre": "Electro", "similarity": 89.8 },
+      "track_2": { "file": "downloads/untitled-20260322102104-2.mp3", "hit_potential": 6.3, "bpm_delta": -1.43, "key_match": true, "top_genre": "Electro House", "similarity": 91.4 },
+      "best_match_track": "downloads/untitled-20260322102104-2.mp3",
+      "best_quality_track": "downloads/untitled-20260322102104-2.mp3"
+    }
+  ],
+  "best_by_hit_potential": {
+    "iteration": 31,
+    "track": "downloads/df37a992-e92a-47bc-aa54-8544a235b9da.mp3",
+    "hit_potential": 7.0,
+    "top_genre": "Electro House",
+    "bpm_delta": -2.73,
+    "similarity": 91.4
+  },
+  "best_by_match": {
+    "iteration": 26,
+    "track": "downloads/db8618bd-7368-4244-a142-8f032563c38c.mp3",
+    "bpm_delta": null,
+    "key_match": true,
+    "top_genre": "Electro House",
+    "hit_potential": null,
+    "similarity": 93.4
+  }
+}

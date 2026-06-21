@@ -1,0 +1,33 @@
+# Suno Behavior Journal
+
+- Adding "techno-inflected" to a progressive house prompt causes BPM to drift upward by 4-8 BPM and increases likelihood of Tech Trance genre classification.
+- Specifying BPM as "approximately N BPM" in prose does not reliably anchor the detected BPM; use an exact integer instead.
+- Suno consistently generates approximately 6-7 BPM above the stated BPM for big room electro house prompts; account for this offset when choosing the BPM value to state.
+- Weirdness and style-influence browser state persists across sessions; always verify More Options state before running to ensure consistent behavior.
+- Key stated in prose is not reliably honored for big room electro house; output typically lands 2-3 semitones from the stated key regardless of phrasing.
+- Compensating for key drift by stating a higher target key (e.g. asking for A major hoping to land on G) can make the drift worse, not better.
+- "Detuned lead synth" and "filtered sweep pad" language strongly triggers Trance genre classification; replace with "staccato electro house lead synth" and "chopped offbeat chord hit" to anchor genre in House.
+- "Slow-filter" and "progressive" in arc/build descriptions pull genre toward Progressive Trance; use "tension build" and "electro house drop" instead.
+- Explicitly naming "electro house" multiple times in instrument and arc descriptors reliably anchors the top genre as Electronic---House.
+- Running the same prompt multiple times produces different genre slot distributions due to Suno randomness; a prompt that produces 4/5 genre matches may produce 5/5 on a subsequent run.
+- Stating A minor consistently produces C minor output (3 semitones up) for electro house / future bass style tracks, confirmed across 3 independent iterations.
+- BPM output variance within a single prompt is high: same prompt produced both 118.5 and 136.9 BPM in one generation run, a spread of 18 BPM.
+- "Wobble bass" and "marimba-guitar" in a house prompt caused severe key drift (to F major, 6 semitones off) and introduced Chiptune genre classification; both should be avoided in house/EDM prompts.
+- "Tropical pluck synth" language safely adds Tropical House genre flavor without causing key drift or genre contamination.
+- Weirdness=40 is the sweet spot for hit potential on electro house / tropical house prompts; weirdness=10 and weirdness=60 both reduce hit potential.
+- Hit potential is driven by the product of approachability and engagement; high engagement with low approachability (or vice versa) produces lower hit potential than balanced moderate values of both.
+- For EDM prompts, reducing approachability language does not reliably increase the approachability score; the same prompt at the same weirdness setting can produce approachability ranging from 0.08 to 0.51 due to Suno's randomness.
+- Stating BPM at 131 or higher in a big room electro house prompt pushes output BPM to 135-144, crossing the Tech Trance classification boundary; keep stated BPM at 128 or lower to hold Electro House genre classification.
+- The word "stabs" in any chord descriptor triggers Tech Trance classification regardless of surrounding genre anchors; use "hits" instead.
+- Adding "simple repeating" to a melodic hook descriptor can increase hit potential by 0.3-0.5 but may shift top genre from Electro House to House or Electro.
+- "Short-decay pluck synth" language triggers Chiptune genre classification in electro house prompts; use "staccato pluck synth" instead.
+- The phrase "dubstep-weight" in a bass descriptor adds Dubstep to the genre stack without displacing the top genre, which is useful for tracks that blend electro house with bassline character.
+- Stated BPM of 128 in an electro house future bounce prompt produced output BPM of 130.8 and 136.6 across two simultaneous generations, a narrower spread than purely big room prompts; "future bounce" framing appears to tighten BPM consistency slightly.
+- Stated BPM of 131 or higher triggers Tech Trance classification in all electro house framing, not only "big room"; "future bounce" framing does not bypass this threshold.
+- "UK bassline 4x4 garage pattern" language in a bass descriptor causes extreme BPM overshoot (160+ BPM with stated 132) and should be avoided in electro house prompts.
+- Specifying a fixed note count in a melodic hook descriptor (e.g. "4-note hook") causes both simultaneous generations to converge on the same melody; use qualitative descriptors ("slow, sparse hook with breathing room") instead to preserve variation between the two tracks.
+- Tech Trance classification can occur when output BPM exceeds approximately 140, even when stated BPM is 130 or below; the trigger is tied to actual output BPM not stated BPM.
+- Stated BPM 130 with electro house future bounce framing produces output BPM in the 128-140 range with high variance; about one in four generations crosses 140 and lands in Tech Trance.
+- When a well-tuned prompt (specific genre + key + tempo + instrument combination) is run multiple times, simultaneous generations occasionally converge on identical melodies; this is probabilistic -- the same prompt can produce distinct melodies in a subsequent session.
+- A specific sensory anchor (e.g. "50,000 people in a festival arena") can cause Suno to lock onto one melodic template across runs; replacing the anchor with a different image breaks the lock, but the new anchor may reduce acoustic similarity to the reference by up to 2 percentage points.
+- "Unexpected contour" in a melodic hook descriptor pushes Suno toward atypical, non-genre-typical melodies and risks Techno or Chiptune genre misclassification in electro house prompts; avoid it.

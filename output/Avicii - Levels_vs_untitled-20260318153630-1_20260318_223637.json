@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "analyzed_at": "2026-03-18T22:36:37Z",
+    "reference_file": "C:\\Code\\Personal\\suno-downloader\\reference\\Avicii - Levels.mp3",
+    "suno_file": "C:\\Code\\Personal\\suno-downloader\\downloads\\untitled-20260318153630-1.mp3"
+  },
+  "reference": {
+    "bpm_bpm": 132.9,
+    "bpm_source": "detected",
+    "key": {
+      "root": "G",
+      "mode": "major"
+    },
+    "tags": {
+      "instruments": [
+        "techno",
+        "fast",
+        "electronic",
+        "loud",
+        "synth"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---House",
+        "Electronic---Electro House",
+        "Electronic---Electro",
+        "Electronic---Progressive House",
+        "Electronic---Techno"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    }
+  },
+  "suno": {
+    "bpm_bpm": 134.62,
+    "bpm_source": "detected",
+    "key": {
+      "root": "C",
+      "mode": "minor"
+    },
+    "tags": {
+      "instruments": [
+        "fast",
+        "techno",
+        "electronic",
+        "dance",
+        "beat"
+      ],
+      "mood": [
+        "raw",
+        "bright",
+        "mysterious"
+      ],
+      "energy": "high energy",
+      "genre": [
+        "Electronic---Trance",
+        "Electronic---Tech Trance",
+        "Electronic---House",
+        "Electronic---Techno",
+        "Electronic---Progressive House"
+      ]
+    },
+    "melody": {
+      "descriptors": [
+        "simple",
+        "sparse",
+        "chromatic"
+      ]
+    }
+  },
+  "diff": {
+    "bpm": {
+      "reference_bpm": 132.9,
+      "suno_bpm": 134.62,
+      "delta_bpm": 1.72
+    },
+    "key": {
+      "reference_key": "G major",
+      "suno_key": "C minor",
+      "match": false,
+      "distance_semitones": 5
+    },
+    "tags": {
+      "instruments_in_reference_not_suno": [
+        "loud",
+        "synth"
+      ],
+      "instruments_in_suno_not_reference": [
+        "dance",
+        "beat"
+      ],
+      "mood_in_reference_not_suno": [],
+      "mood_in_suno_not_reference": [],
+      "energy_match": true,
+      "genre_in_reference_not_suno": [
+        "Electronic---Electro House",
+        "Electronic---Electro"
+      ],
+      "genre_in_suno_not_reference": [
+        "Electronic---Trance",
+        "Electronic---Tech Trance"
+      ]
+    },
+    "melody": {
+      "descriptors_in_reference_not_suno": [],
+      "descriptors_in_suno_not_reference": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+session/
+downloads/
+.env
+node_modules/
+*.png
+
+# Copyrighted reference audio + personal files — never publish
+reference/
+
+# Local Claude Code config + dev artifacts
+.claude/
+dev-team-output/
